@@ -7,7 +7,7 @@ export default function Footer() {
       <Container>
         <Row className="justify-content-center">
           <Col md="auto" className="text-center">
-            <small>© 2025 Geo_Production</small>
+            <small>© GeoStackLabs</small>
           </Col>
         </Row>
       </Container>
