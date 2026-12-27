@@ -35,7 +35,7 @@ export default async function handler(req, res) {
 
     // Email content
     const mailOptions = {
-      from: `"${name}" <${process.env.SMTP_USER}>`,
+      from: { name, address: process.env.SMTP_USER }, // object form: nodemailer v11 quotes the name safely
       to: process.env.RECIPIENT_EMAIL, // george@geostacklabs.com
       replyTo: email,
       subject: `Portfolio Contact from ${name}`,
